@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>3D City Traffic Runner</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+    <div id="game-container"></div>
+
+    <!-- HUD Overlay -->
+    <div id="hud">
+        <div class="hud-card top-left">
+            <span class="hud-label">HIGH SCORE</span>
+            <span id="high-score" class="hud-value">0</span>
+        </div>
+        <div class="hud-card top-center">
+            <span class="hud-label">SCORE</span>
+            <span id="score" class="hud-value">0</span>
+        </div>
+        <div class="hud-card top-right">
+            <span class="hud-label">COINS</span>
+            <span id="coins" class="hud-value">?? 0</span>
+        </div>
+        <div id="powerup-status" class="powerup-status"></div>
+    </div>
+
+    <!-- Start Screen Overlay -->
+    <div id="start-screen" class="overlay">
+        <div class="menu-card">
+            <h1 class="title">CITY TRAFFIC<br><span>RUNNER</span></h1>
+            <p class="subtitle">Dodge traffic, collect coins, and survive!</p>
+            <div class="controls-guide">
+                <div><span>? / ?</span> or <span>Swipe</span> : Change Lane</div>
+                <div><span>Space / Up</span> or <span>Tap</span> : Jump</div>
+            </div>
+            <button id="start-btn" class="btn">START GAME</button>
+        </div>
+    </div>
+
+    <!-- Game Over Screen Overlay -->
+    <div id="game-over-screen" class="overlay hidden">
+        <div class="menu-card">
+            <h1 class="title crash-title">CRASHED!</h1>
+            <div class="stats-container">
+                <div class="stat-box">
+                    <span class="stat-label">FINAL SCORE</span>
+                    <span id="final-score" class="stat-value">0</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-label">COINS COLLECTED</span>
+                    <span id="final-coins" class="stat-value">0</span>
+                </div>
+            </div>
+            <button id="restart-btn" class="btn">PLAY AGAIN</button>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
